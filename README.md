@@ -69,6 +69,13 @@ Welcome to my GitHub portfolio. I build **high-performance web & mobile apps** a
 
 <div align="center">
 
+### Folioary
+**[Live Demo](https://www.folioary.com)**  
+_Resume-to-portfolio platform that helps developers, designers, marketers, and authors create and publish professional portfolio websites in under 60 seconds._  
+**Tech:** Next.js, MongoDB, Zustand, Payment Gateway
+
+---
+
 ### Fluentyx
 **[View on GitHub](https://github.com/unfathomable-08/fluentyx)**  
 _A live Arabic learning platform with AI-powered tutorials and real-time Q&A._  
@@ -80,13 +87,6 @@ _A live Arabic learning platform with AI-powered tutorials and real-time Q&A._
 **[View on GitHub](https://github.com/unfathomable-08/awaza-app)**  
 _Complete social media app with live chats, posts, likes, and comments._  
 **Tech:** Expo, React Native, Firebase, Node.js, Express.js  
-
----
-
-### Voice Assistant
-**[View on GitHub](https://github.com/unfathomable-08/Voice-Assitant)**  
-_Real-time AI-driven voice assistant powered by LiveKit and Google Gemma._  
-**Tech:** Python, LiveKit, Google Generative AI  
 
 </div>
 
