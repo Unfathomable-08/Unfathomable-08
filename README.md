@@ -94,7 +94,7 @@ _Complete social media app with live chats, posts, likes, and comments._
 
 <h2 align="center"> ── GitHub Stats ── </h2>
 
-![Top Languages](https://github-readme-stats-wheat-nine-24.vercel.app/api/top-langs/?username=Unfathomable-08&show_icons=true&locale=en&layout=compact&theme=transparent&langs_count=8)
+![Top Languages](https://github-readme-stats-wheat-nine-24.vercel.app/api/top-langs/?username=Unfathomable-08&show_icons=true&locale=en&layout=compact&theme=transparent&langs_count=7)
 
 ---
 
